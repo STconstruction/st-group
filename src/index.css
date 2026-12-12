@@ -1,0 +1,19 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-offwhite text-charcoal font-sans antialiased}
+h1,h2,h3{font-stretch:115%;@apply font-extrabold tracking-tight}
+:focus-visible{outline:3px solid #C8A252;outline-offset:2px}
+@layer components{
+.wrap{@apply mx-auto max-w-6xl px-5}
+.btn{@apply inline-flex items-center justify-center gap-2 px-5 py-3 font-semibold transition}
+.gold{@apply bg-gold text-matte hover:brightness-110}
+.line{@apply border border-current hover:bg-gold hover:text-matte}
+.card{@apply bg-white border-t-4 border-gold p-6 shadow-sm}
+.field{@apply w-full border border-neutral-300 bg-white px-3 py-3 text-charcoal}
+}
+.stripe{height:6px;background:repeating-linear-gradient(90deg,#C8A252 0 48px,transparent 48px 72px),#111}
+.track{display:flex;width:max-content;animation:run 45s linear infinite}
+.marq:hover .track,.marq:focus-within .track{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}
+.rise{animation:rise .7s both}@keyframes rise{from{opacity:0;transform:translateY(20px)}}
+.reveal{opacity:0;transform:translateY(18px);transition:.6s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.track,.rise{animation:none}.marq{overflow-x:auto}.reveal{opacity:1;transform:none;transition:none}}
