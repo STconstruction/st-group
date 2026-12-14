@@ -9,6 +9,7 @@ const seoPlugin = () => ({
     const meta = (key, name, content) => ({ tag: 'meta', attrs: { [key]: name, content }, injectTo: 'head' })
     const business = {
       '@context': 'https://schema.org', '@type': 'GeneralContractor', name: c.name, url: seo.url,
+      alternateName: ['S and T Construction', 'S&T Group', 'S and T Group'],
       telephone: c.tel, email: c.email, foundingDate: String(c.established), logo: seo.url + c.logoImage,
       address: { '@type': 'PostalAddress', streetAddress: 'Rahera, Sahar', addressLocality: 'Mathura', addressRegion: 'Uttar Pradesh', postalCode: '281502', addressCountry: 'IN' },
       sameAs: Object.values(social).filter(u => u && new URL(u).pathname !== '/'),

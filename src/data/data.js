@@ -2,13 +2,12 @@
 // Add karna: list mein ek line copy karo, neeche paste karo, text/photo ka naam badlo.
 // Hatana: wo line delete karo. Har line ke end mein comma rahe.
 
-// Google search: apna domain aur title
 export const seo = {
-  "url": "https://www.example.com",
-  "title": "S & T Group | Civil Construction Company in Mathura, UP",
-  "description": "S & T Group, Mathura: RE wall, retaining wall, road construction, friction slab crash barrier and ROB works in Uttar Pradesh, India.",
+  "url": "https://st-group-bay.vercel.app",
+  "title": "S & T Group (S and T Construction) | Mathura, UP",
+  "description": "S & T Group, also searched as S and T Construction, Mathura: RE wall, retaining wall, road, crash barrier and ROB works in Uttar Pradesh.",
   "pages": {
-    "/": "Civil Construction Company in Mathura, UP",
+    "/": "S and T Construction, Mathura",
     "/services": "RE Wall, Retaining Wall, Road & ROB Services",
     "/projects": "Infrastructure Projects",
     "/about": "About Us",
