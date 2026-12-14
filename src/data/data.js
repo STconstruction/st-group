@@ -2,6 +2,7 @@
 // Add karna: list mein ek line copy karo, neeche paste karo, text/photo ka naam badlo.
 // Hatana: wo line delete karo. Har line ke end mein comma rahe.
 
+// Google search: apna domain aur title
 export const seo = {
   "url": "https://st-group-bay.vercel.app",
   "title": "S & T Group (S and T Construction) | Mathura, UP",
@@ -35,7 +36,7 @@ export const company = {
   "sector": "Civil Infrastructure & Construction Services",
   "established": 2025,
   "hq": "Mathura, Uttar Pradesh, India",
-  "tagline":"We provide end-to-end construction solutions, combining innovative designs, superior craftsmanship, and quality materials to bring your vision to life. From planning to completion, we build with precision, trust, and excellence.",
+  "tagline": "We provide end-to-end construction solutions, combining innovative designs, superior craftsmanship, and quality materials to bring your vision to life. From planning to completion, we build with precision, trust, and excellence.",
   "motto": "Quality in every beam, integrity in every project.",
   "address": "Rahera, Sahar, District Mathura, UP - 281502",
   "phone": "+91 9756791467",
@@ -87,10 +88,10 @@ export const clients = [
 
 // Home ke numbers
 export const stats = [
+  ["13","Total projects"],
+  ["5","Running projects"],
+  ["8","Completed projects"],
   ["2025","Year established"],
-  ["4+","Major infrastructure clients"],
-  ["100%","IS Code compliance"],
-  ["Zero","Compromise on safety"],
 ]
 
 // Why choose us
@@ -106,39 +107,36 @@ export const pillars = [
 // Project ke tabs
 export const filters = [
   "All",
-  "RE Walls",
-  "Precast Casting Yards",
-  "Crash Barriers & Roads",
+  "Running",
 ]
 
 // PROJECTS: category tabs wale naam se same honi chahiye (photo: public/images/projects)
 export const projects = [
-  {"title":"Sample: Highway RE wall","category":"RE Walls","scope":"Panel erection and backfilling","location":"Location to be added","image":"/images/projects/1.jpg"},
-  {"title":"Sample: ROB approach wall","category":"RE Walls","scope":"Reinforced earth approach","location":"Location to be added","image":"/images/projects/2.jpg"},
-  {"title":"Sample: Panel casting yard","category":"Precast Casting Yards","scope":"Precast facia panel casting","location":"Location to be added","image":"/images/projects/3.jpg"},
-  {"title":"Sample: Barrier casting bay","category":"Precast Casting Yards","scope":"Crash barrier precasting","location":"Location to be added","image":"/images/projects/4.jpg"},
-  {"title":"Sample: Friction slab barrier","category":"Crash Barriers & Roads","scope":"Casting and installation","location":"Location to be added","image":"/images/projects/5.jpg"},
-  {"title":"Sample: Road works","category":"Crash Barriers & Roads","scope":"WBM and bituminous surfacing","location":"Location to be added","image":"/images/projects/6.jpg"},
+  {"title":"Amethi project","category":"Running","scope":"Work in progress","location":"Amethi, Uttar Pradesh","image":"/images/projects/1.jpg"},
+  {"title":"Rewa project","category":"Running","scope":"Work in progress","location":"Rewa, Madhya Pradesh","image":"/images/projects/2.jpg"},
+  {"title":"Bhopal project","category":"Running","scope":"Work in progress","location":"Bhopal, Madhya Pradesh","image":"/images/projects/3.jpg"},
+  {"title":"Itarsi project","category":"Running","scope":"Work in progress","location":"Itarsi, Madhya Pradesh","image":"/images/projects/4.jpg"},
+  {"title":"Vadodara project","category":"Running","scope":"Work in progress","location":"Vadodara, Gujarat","image":"/images/projects/5.jpg"},
 ]
 
 // About, founder, vision, mission
 export const about = {
-  who: "At S & T Group, we believe every great structure begins with a strong foundation and a commitment to quality. Established in 2025 and based in Mathura, Uttar Pradesh, we are a growing civil infrastructure and construction company dedicated to delivering reliable, durable, and high-quality engineering solutions. With expertise in retaining walls, Reinforced Earth (RE) walls, road construction, crash barriers, and Railway Over Bridges (ROBs), we take pride in turning challenging projects into lasting structures. Our approach is built on skilled workmanship, attention to detail, timely execution, and honest business values. Our goal is simple — to build infrastructure that connects communities, supports development, and stands strong for generations to come.",
-  founder: {
-    name: "Jugendra Singh",
-    role: "Managing Director & Founder",
-    photo: "/images/founder/founder.jpg",
-    "quote": "At S & T Group, every structure we build carries our promise. We stand for quality work, timely delivery and lasting trust with our clients.",  },
-  vision: "To be a trusted name in India's infrastructure sector, known for quality construction, safe worksites and timely delivery, and to contribute to building stronger roads and a better future.",
-  mission: [
+  "who": "At S & T Group, we believe every great structure begins with a strong foundation and a commitment to quality. Established in 2025 and based in Mathura, Uttar Pradesh, we are a growing civil infrastructure and construction company dedicated to delivering reliable, durable, and high-quality engineering solutions. With expertise in retaining walls, Reinforced Earth (RE) walls, road construction, crash barriers, and Railway Over Bridges (ROBs), we take pride in turning challenging projects into lasting structures. Our approach is built on skilled workmanship, attention to detail, timely execution, and honest business values. Our goal is simple — to build infrastructure that connects communities, supports development, and stands strong for generations to come.",
+  "founder": {
+    "name": "Jugendra Singh",
+    "role": "Managing Director & Founder",
+    "photo": "/images/founder/founder.jpg",
+    "quote": "At S & T Group, every structure we build carries our promise. We stand for quality work, timely delivery and lasting trust with our clients."
+  },
+  "vision": "To be a trusted name in India's infrastructure sector, known for quality construction, safe worksites and timely delivery, and to contribute to building stronger roads and a better future.",
+  "mission": [
     "Deliver work that meets IS Codes and client specifications.",
     "Complete projects on schedule.",
     "Ensure the safety of every worker and road user.",
     "Build long-term client relationships through honest dealings.",
     "Adopt modern construction techniques and invest in our people."
   ]
-};
-
+}
 
 // Careers: work culture
 export const culture = [
