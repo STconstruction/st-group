@@ -22,7 +22,7 @@ export const social = {
   "facebook": "https://www.facebook.com/share/1KaiWmWBiY/",
   "instagram": "https://www.instagram.com/stgroup.mathura/",
   "linkedin": "https://linkedin.com/",
-  "youtube": "https://youtube.com/"
+  // "youtube": "https://youtube.com/"
 }
 
 // Company naam, phone, email, address, GST, logo
