@@ -19,8 +19,8 @@ export const seo = {
 
 // Social media links
 export const social = {
-  "facebook": "https://facebook.com/",
-  "instagram": "https://instagram.com/",
+  "facebook": "https://www.facebook.com/share/1KaiWmWBiY/",
+  "instagram": "https://www.instagram.com/stgroup.mathura/",
   "linkedin": "https://linkedin.com/",
   "youtube": "https://youtube.com/"
 }
